@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prathika S — AI and Machine Learning student portfolio">
+  <title>Prathika S | AI & Machine Learning Portfolio</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#121a30; --text:#edf2ff; --muted:#a9b5d0; --accent:#7c9cff; --line:#273451; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:inherit; }
+    .wrap { width:min(1050px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:5; background:#0b1020eF; border-bottom:1px solid var(--line); backdrop-filter:blur(12px); }
+    nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { font-weight:800; letter-spacing:.3px; }
+    nav ul { display:flex; flex-wrap:wrap; gap:20px; list-style:none; margin:0; padding:0; }
+    nav a { text-decoration:none; color:var(--muted); font-size:.94rem; }
+    nav a:hover { color:var(--text); }
+    .hero { padding:100px 0 82px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:800; }
+    h1 { font-size:clamp(2.7rem,7vw,5.4rem); line-height:1.04; margin:14px 0; letter-spacing:-2px; }
+    h1 span { color:var(--accent); }
+    .lead { color:var(--muted); max-width:680px; font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .btn { display:inline-block; padding:11px 17px; border-radius:10px; text-decoration:none; font-weight:700; border:1px solid var(--line); }
+    .primary { background:var(--accent); color:#071027; border-color:var(--accent); }
+    section { padding:55px 0; border-top:1px solid var(--line); }
+    h2 { font-size:2rem; margin:0 0 18px; }
+    .muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat( auto-fit, minmax(230px,1fr)); gap:16px; }
+    .card { background:var(--panel); border:1px solid var(--line); padding:20px; border-radius:16px; }
+    .card h3 { margin:0 0 8px; }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; }
+    .tag { padding:7px 11px; border:1px solid var(--line); background:var(--panel); border-radius:999px; color:var(--muted); font-size:.9rem; }
+    .placeholder { border-left:3px solid var(--accent); padding:10px 14px; background:#111a30; color:var(--muted); border-radius:0 10px 10px 0; }
+    footer { padding:28px 0 42px; color:var(--muted); text-align:center; }
+    @media(max-width:620px) { nav { align-items:flex-start; flex-direction:column; padding:14px 0; } nav ul { gap:12px; } .hero { padding:70px 0 55px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <div class="brand">Prathika S </div>
+      <ul>
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" style="border:0">
+      <div class="eyebrow">AI • Machine Learning • Student Portfolio</div>
+      <h1>Hi, I'm <span>Prathika S</span></h1>
+      <p class="lead">A college student building practical skills in Artificial Intelligence and Machine Learning. I enjoy learning how data and intelligent systems can be used to solve real-world problems.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About Me</h2>
+        <p class="muted">Aspiring AI/ML practitioner upskilling through HCL GUVI, with hands-on experience in core machine learning concepts, data workflows, and project-based problem solving. I focus on turning theoretical concepts into working projects while continuously strengthening my technical and analytical skills.</p>
+        <div class="placeholder">B.E. Computer Science and Engineering, Panimalar Engineering College (September 2025 – May 2029). Current year: Second Year.</div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Technical Skills</h2>
+        <p class="muted">Technical skills and interests listed in your resume and details provided: Python, Machine Learning, SQL, HTML, and Data Handling. Soft skill: Creative. Areas of interest: Programming and Digital Marketing.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">Data Handling</span><span class="tag">Creative</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Featured Projects</h2>
+        <p class="muted">Projects section — add your completed AI/ML projects here as you build them. Each entry can include the problem, tools, approach, and GitHub repository link.</p>
+        <div class="grid">
+          <article class="card"><h3>Google Pay Expense Sharing</h3><p class="eyebrow">Python Developer</p><p class="muted">Designed Splitpay for expense management, equal and custom splitting, SQLite integration, expense tracking, and balance calculation.</p><p class="muted">Add individual repository URL when available.</p></article>
+          <article class="card"><h3>Tesla Autopilot Clone – Object Detection</h3><p class="eyebrow">Deep Learning Developer</p><p class="muted">Built an Autopilot-inspired computer vision model to detect vehicles, pedestrians, and traffic signs.</p><p class="muted">Add individual repository URL when available.</p></article>
+          <article class="card"><h3>Facial Recognition System</h3><p class="eyebrow">Python Developer</p><p class="muted">Developed a face detection and identification system using Python and OpenCV.</p><p class="muted">Add individual repository URL when available.</p></article>
+          <article class="card"><h3>Cardeko Car Price Prediction Model</h3><p class="eyebrow">Machine Learning Developer</p><p class="muted">Built a machine learning model to predict car prices from vehicle features and historical data.</p><p class="muted">Add individual repository URL when available.</p></article>
+          <article class="card"><h3>Google Street View – Landmark Recognition</h3><p class="eyebrow">Machine Learning Developer</p><p class="muted">Built a computer vision model to identify landmarks from images.</p><p class="muted">Add individual repository URL when available.</p></article>
+          <article class="card"><h3>Tesla Stock Price Forecasting Using LSTM</h3><p class="eyebrow">Deep Learning Developer</p><p class="muted">Developed an LSTM model to analyze historical Tesla stock data and forecast future prices.</p><p class="muted">Add individual repository URL when available.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <h2>Education & Certifications</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Education</h3>
+            <p class="muted">B.E. Computer Science<br>Panimalar Engineering College<br>[2025-2029]</p>
+          </article>
+          <article class="card">
+            <h3>Certifications</h3>
+            <ul class="muted">
+              <li>Build &amp; Deploy AI Apps with Google AI Studio: Multilingual AI Speech App Development — GUVI, Jul 2026</li>
+              <li>MySQL Complete Course – SQL Database Training — GUVI, Aug 2026</li>
+              <li>JavaScript — GUVI, Oct 2026</li>
+              <li>Introduction to MongoDB — GUVI, Nov 2026</li>
+              <li>Artificial Intelligence and Machine Learning Course — GUVI, Dec 2026</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="muted">I’m open to learning opportunities, collaborations, and beginner-friendly AI/ML projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:shanmugamprathika@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/Prathika-S-git" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/prathika-s-pec" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+        <p class="muted">Email: <a href="mailto:shanmugamprathika@gmail.com">shanmugamprathika@gmail.com</a></p>
+        <p class="placeholder">GitHub: <a href="https://github.com/Prathika-S-git" target="_blank" rel="noreferrer">github.com/Prathika-S-git</a><br>LinkedIn: <a href="https://www.linkedin.com/in/prathika-s-pec" target="_blank" rel="noreferrer">linkedin.com/in/prathika-s-pec</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© <span id="year"></span> Prathika S • AI & Machine Learning Portfolio</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
